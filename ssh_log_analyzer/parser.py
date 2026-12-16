@@ -50,7 +50,9 @@ def _parse_time(raw: str, year: int) -> Optional[datetime]:
     try:
         if "T" in raw:
             # keep the server wall-clock time; mixing aware and naive datetimes is not allowed
-            return datetime.fromisoformat(raw.replace("Z", "+00:00")).replace(tzinfo=None)
+            # Python < 3.11 fromisoformat accepts only 3 or 6 fraction digits -> pad to 6
+            raw = re.sub(r"\.(\d{1,6})\d*", lambda m: "." + m.group(1).ljust(6, "0"), raw.replace("Z", "+00:00"))
+            return datetime.fromisoformat(raw).replace(tzinfo=None)
         return datetime.strptime(f"{year} {raw}", "%Y %b %d %H:%M:%S")
     except ValueError:
         return None
