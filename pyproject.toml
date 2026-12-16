@@ -2,7 +2,7 @@
 name = "ssh-log-analyzer"
 version = "1.0.0"
 description = "Summarise SSH brute-force activity from auth.log"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = {text = "MIT"}
 
 [project.scripts]

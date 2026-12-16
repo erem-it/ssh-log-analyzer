@@ -54,7 +54,7 @@ python3 -m ssh_log_analyzer auth.log* -f bans --ban-threshold 50 \
 python3 -m ssh_log_analyzer auth.log* --alias 198.51.100.7=office
 ```
 
-No dependencies — standard library only, Python 3.9+.
+No dependencies — standard library only, Python 3.10+.
 
 ## What it understands
 
