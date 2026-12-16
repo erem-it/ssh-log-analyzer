@@ -1,0 +1,9 @@
+2026-12-13T00:01:55.656135+03:00 web1 sshd[100]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.10  user=root
+2026-12-13T00:01:57.276396+03:00 web1 sshd[100]: Failed password for root from 203.0.113.10 port 40538 ssh2
+2026-12-13T00:02:01.000000+03:00 web1 sshd[100]: message repeated 4 times: [ Failed password for root from 203.0.113.10 port 40538 ssh2]
+2026-12-13T00:02:05.000000+03:00 web1 sshd[100]: error: maximum authentication attempts exceeded for root from 203.0.113.10 port 40538 ssh2 [preauth]
+2026-12-13T01:10:00.000000+03:00 web1 sshd[101]: Invalid user oracle from 198.51.100.23 port 51000
+2026-12-13T01:10:02.000000+03:00 web1 sshd[101]: Failed password for invalid user oracle from 198.51.100.23 port 51000 ssh2
+2026-12-13T01:10:09.000000+03:00 web1 sshd[102]: Unable to negotiate with 192.0.2.5 port 6000: no matching key exchange method found.
+2026-12-14T09:00:00.000000+03:00 web1 sshd[103]: Accepted publickey for root from 192.0.2.77 port 55000 ssh2: ED25519 SHA256:abc
+2026-12-14T09:30:00.000000+03:00 web1 CRON[104]: pam_unix(cron:session): session opened for user root

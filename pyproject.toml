@@ -1,0 +1,12 @@
+[project]
+name = "ssh-log-analyzer"
+version = "1.0.0"
+description = "Summarise SSH brute-force activity from auth.log"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[project.scripts]
+ssh-log-analyzer = "ssh_log_analyzer.cli:main"
+
+[tool.setuptools]
+packages = ["ssh_log_analyzer"]
